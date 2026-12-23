@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#212529">
+    <title>Pokémon Collection</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+  <header class="page-header">
+    <img class="pokemon-logo" src="./img/97c2c16d215737b8f997dbdd882f703a1c69a527.gif" alt="Pokémon">
+  </header>
+
+  <main>
+    <section class="search-bar" aria-label="Search and filter Pokémon">
+      <label class="visually-hidden" for="pokemon-search">Search Pokémon by name</label>
+      <input id="pokemon-search" type="search" placeholder="Search your Pokémon" autocomplete="off">
+
+      <label class="visually-hidden" for="type-filter">Filter by type</label>
+      <select id="type-filter">
+        <option value="all">All types</option>
+      </select>
+
+      <label class="visually-hidden" for="sort-order">Sort Pokémon</label>
+      <select id="sort-order">
+        <option value="number-asc">Sort: Number ↑</option>
+        <option value="number-desc">Sort: Number ↓</option>
+        <option value="name-asc">Sort: Name A–Z</option>
+        <option value="name-desc">Sort: Name Z–A</option>
+      </select>
+    </section>
+
+    <section class="cards-container" aria-label="Pokémon collection" aria-live="polite"></section>
+  </main>
+
+  <script src="./pokemons.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
